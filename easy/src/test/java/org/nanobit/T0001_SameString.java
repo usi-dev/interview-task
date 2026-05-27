@@ -19,7 +19,7 @@ public class T0001_SameString {
      * @return процент совпадения от 0 до 100
      */
     public static double matchPercent(String value, String sentence) {
-        return 0;
+        return sentence.compareToIgnoreCase(value);
     }
 
 
